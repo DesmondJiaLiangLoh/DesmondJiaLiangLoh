@@ -8,19 +8,19 @@ My career spans from 2010 across retail, financial services, telecommunications,
 
 ## Flagship projects
 
+- [Enterprise Data Intelligence Hub](https://github.com/DesmondJiaLiangLoh/enterprise-data-intelligence-hub) — Proof of concept in development.
+
 - [Retail Demand Forecasting ML & MLOps](https://github.com/DesmondJiaLiangLoh/retail-demand-forecasting-ml) — XGBoost, external weather/geospatial features, weekly tuning and deployment, scheduled batch inference and KPI-driven rollback.
 
 - [ML-Driven Auto Stock Replenishment System](https://github.com/DesmondJiaLiangLoh/retail-stock-replenishment-system) — Co-engineered Python/PHP application; approximately 80% of product range no longer required manual daily order quantity analysis (historical, self-reported).
-
-- [Enterprise Data Intelligence Hub](https://github.com/DesmondJiaLiangLoh/enterprise-data-intelligence-hub) — Proof of concept in development.
 
 - [Semiconductor Yield Analytics & Process Optimisation](https://github.com/DesmondJiaLiangLoh/semiconductor-yield-process-optimisation) — 2010 SPSS/Excel industrial research, production-floor implementation and modern Python reference.
 
 ## Executable portfolio demonstrations
 
+- [Interactive Hub portal](https://desmondjialiangloh.github.io/hub-portal.html) — original application interface with synthetic execution replay.
 - [XGBoost forecasting results](https://desmondjialiangloh.github.io/xgboost-demo.html) — trained synthetic models and evaluation results.
 - [Auto Stock Replenishment reference](https://desmondjialiangloh.github.io/replenishment-demo.html) — synthetic order planning and KPI rollback sandbox.
-- [Interactive Hub portal](https://desmondjialiangloh.github.io/hub-portal.html) — original application interface with synthetic execution replay.
 - [Statistical forecasting results](https://desmondjialiangloh.github.io/forecast-demo.html) · [Metadata workflow results](https://desmondjialiangloh.github.io/hub-demo.html).
 
 - [Semiconductor statistical reference](https://desmondjialiangloh.github.io/semiconductor-demo.html) — synthetic PCA, clustering, regression, experiment and capability analysis.
